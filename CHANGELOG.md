@@ -5,6 +5,13 @@ Versions are CalVer, `YYYY.M.N`: an unpadded month, and a micro that starts at
 
 ## Unreleased
 
+### Fixed
+
+- `parse()` keeps the case of SVG element and attribute names inside an `<svg>`
+  (`viewBox`, `linearGradient`) on every parser, as html5lib already did. HTML
+  outside the `<svg>` and inside `<foreignObject>` is untouched.
+  ([#46](https://github.com/jefftriplett/django-div/issues/46))
+
 ## 2026.12.1 - 2026-12-07
 
 ### Security
